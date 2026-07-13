@@ -1,147 +1,326 @@
 import Image from "next/image";
-
 import Link from "next/link";
-import HeroBackdrop from "./components/HeroBackdrop";
+
+const services = [
+  {
+    eyebrow: "Leadership",
+    title: "Technical Leadership",
+    description:
+      "Hands-on technical direction for teams responsible for complex, business-critical software.",
+    items: [
+      "Architecture and design reviews",
+      "Code quality and engineering standards",
+      "Developer mentoring and enablement",
+      "Release planning and delivery support",
+    ],
+  },
+  {
+    eyebrow: "Platforms",
+    title: "Platform Engineering",
+    description:
+      "Cloud platforms, workflows, and automation that help developers deliver reliable software efficiently.",
+    items: [
+      "Kubernetes application platforms",
+      "CI/CD pipeline improvement",
+      "Environment provisioning",
+      "Release engineering",
+    ],
+  },
+  {
+    eyebrow: "Modernization",
+    title: "Cloud Modernization",
+    description:
+      "Practical modernization of enterprise software, infrastructure, and delivery processes.",
+    items: [
+      "AWS-hosted application platforms",
+      "Microservices modernization",
+      "Cloud architecture improvements",
+      "Operational efficiency and cost review",
+    ],
+  },
+  {
+    eyebrow: "Integration",
+    title: "Enterprise Integration",
+    description:
+      "Reliable integration across applications, cloud services, billing systems, and external providers.",
+    items: [
+      "REST and SOAP APIs",
+      "GraphQL services",
+      "Event-driven architectures",
+      "Billing and finance integrations",
+    ],
+  },
+];
+
+const stats = [
+  {
+    value: "30",
+    suffix: " years",
+    label: "Enterprise engineering experience",
+  },
+  {
+    value: "12",
+    suffix: "",
+    label: "Microservices supported",
+  },
+  {
+    value: "4",
+    suffix: "",
+    label: "Developers coordinated",
+  },
+  {
+    value: "Days → Hours",
+    suffix: "",
+    label: "Environment provisioning improvement",
+  },
+];
 
 export default function HomePage() {
   return (
-    <>
+    <main>
+      <section className="homeHero">
+        <div className="container homeHeroGrid">
+          <div className="homeHeroContent">
+            <p className="eyebrow">Coastonia Technology Services</p>
 
+            <h1>Engineering Better Platforms</h1>
 
+            <p className="homeHeroLead">
+              Coastonia helps engineering teams build, modernize, and operate
+              reliable software platforms through technical leadership, cloud
+              engineering, automation, and practical delivery.
+            </p>
 
+            <div className="homeHeroActions">
+              <Link className="button primaryButton" href="/contact">
+                Start a Conversation
+              </Link>
 
+              <Link
+                className="button secondaryButton"
+                href="/current-engagement"
+              >
+                View Platform Experience
+              </Link>
+            </div>
 
-      <section className="hero" style={{ position: "relative" }}>
-
-    
-    
-      <HeroBackdrop />
-  <div style={{ position: "relative" }}>
-    {/* existing hero content stays the same */}
-        <h1>Engineering Better Platforms</h1>
-	 <div className="introGrid">
-    {/* Text */}
-        <div className="introText">
-
-
-
-<h2>Technical Leadership and Platform Engineering</h2>
-<p>
-  Coastonia Technology Services helps engineering teams build, modernize,
-  and operate reliable software platforms through hands-on technical
-  leadership, cloud engineering, automation, and practical delivery.
-</p>
-
-
-	
- 	</div>
-
-
-  {/* Image */}
-    <div className="introVisual">
-      <Image
-        src="/images/devops-cicd-transparent.png"
-        alt="DevOps and CI/CD lifecycle for cloud-native platforms"
-        width={1400}
-        height={800}
-        priority
-      />
-    </div>
-
-
-
- {/* Image */}
-    <div className="introVisual">
-      <Image
-        src="/images/billing-rev-man-transparent.png"
-        alt="Billing and Revenue Management"
-        width={1400}
-        height={800}
-        priority
-      />
-    </div>
-
-<div className="introText">
-
-<h2>Billing & Revenue Management</h2>
-
-<p>
-  Coastonia Technology Services brings deep hands-on experience with enterprise billing platforms, including extensive work in <strong>Oracle Billing and Revenue Management (BRM)</strong>.
-  Our approach remains platform-agnostic, allowing us to adapt solutions to existing systems or guide clients through modernization and migration initiatives.
-</p>
-
-
-
- </div>
-   </div>
-
-    </div>
-      </section>
-
-
-
-
-
-
-
-
-<div className="divider" />
-      
-      <section className="section">
-        <h2>What Coastonia Technology Services Delivers</h2>
-        <div className="grid cols-3">
-          <div className="card">
-            <h3>💳 Enterprise Billing & Oracle BRM</h3>
-            <p>Oracle BRM consulting, modernization, upgrades/migrations, and end-to-end billing enablement.</p>
+            <div className="homeHeroTrust">
+              <span>Technical Leadership</span>
+              <span>Platform Engineering</span>
+              <span>Cloud Modernization</span>
+              <span>Enterprise Integration</span>
+            </div>
           </div>
-          <div className="card">
-            <h3>Cloud Platforms (AWS)</h3>
-            <p>AWS-hosted microservices operations, Kubernetes delivery, RDS/PostgreSQL ownership, and platform reliability.</p>
-          </div>
-          <div className="card">
-            <h3>DevOps & Release Governance</h3>
-            <p>CI/CD design and governance, release management, environment strategy, and operational excellence.</p>
+
+          <div className="homeHeroVisual" aria-hidden="true">
+            <div className="heroGlow heroGlowOne" />
+            <div className="heroGlow heroGlowTwo" />
+
+            <div className="heroImageFrame">
+              <Image
+                src="/images/devops-cicd-transparent.png"
+                alt=""
+                width={720}
+                height={560}
+                className="heroPlatformImage"
+                priority
+              />
+            </div>
+
+            <div className="heroFloatingCard heroFloatingCardTop">
+              <span className="heroFloatingLabel">Platform Focus</span>
+              <strong>Build · Modernize · Operate</strong>
+            </div>
+
+            <div className="heroFloatingCard heroFloatingCardBottom">
+              <span className="heroStatusDot" />
+              <div>
+                <span className="heroFloatingLabel">Engineering Outcome</span>
+                <strong>Reliable delivery at scale</strong>
+              </div>
+            </div>
           </div>
         </div>
       </section>
-<div className="divider" />
-      {/* Clients anchor target */}
-      <section id="clients" className="section anchorTarget">
-        <h2>Selected Clients & Engagements</h2>
-        <p>
-          Coastonia Technology Services works with organizations operating enterprise-scale, cloud-native platforms, providing
-          hands-on architectural and operational leadership.
-        </p>
 
-        <div className="grid cols-2">
-          <div className="card">
-            <h3>Congero Technology Group</h3>
-            <p>
-              Principal consulting engagement providing platform architecture, DevOps leadership, and release governance for
-              cloud-based billing systems.
-            </p>
+      <section className="homeStatsSection">
+        <div className="container homeStatsGrid">
+          {stats.map((stat) => (
+            <div className="homeStat" key={stat.label}>
+              <div className="homeStatValue">
+                {stat.value}
+                {stat.suffix && <span>{stat.suffix}</span>}
+              </div>
+              <p>{stat.label}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="section homeIntroSection">
+        <div className="container narrowContent">
+          <p className="eyebrow">Practical Engineering Leadership</p>
+
+          <h2>Helping Engineering Teams Deliver Better Software</h2>
+
+          <p className="sectionLead">
+            Modern software delivery requires more than new tools. It requires
+            clear technical direction, reliable engineering practices,
+            production ownership, and platforms that help developers succeed.
+          </p>
+
+          <p>
+            Coastonia works alongside engineering, product, quality assurance,
+            and operations teams to improve software delivery, modernize
+            platforms, automate repetitive work, strengthen production
+            reliability, and raise engineering standards.
+          </p>
+        </div>
+      </section>
+
+      <section className="section homeServicesSection">
+        <div className="container">
+          <div className="sectionHeaderRow">
+            <div>
+              <p className="eyebrow">What We Do</p>
+              <h2>Services Designed Around Engineering Outcomes</h2>
+            </div>
+
+            <Link className="textLink" href="/services">
+              View all services →
+            </Link>
           </div>
-          <div className="card">
-            <h3>Embrix</h3>
-            <p>
-              Architectural and operational support for a cloud-native, microservices-based billing platform hosted on AWS.
-            </p>
+
+          <div className="homeServiceGrid">
+            {services.map((service) => (
+              <article className="homeServiceCard" key={service.title}>
+                <p className="serviceEyebrow">{service.eyebrow}</p>
+                <h3>{service.title}</h3>
+                <p>{service.description}</p>
+
+                <ul>
+                  {service.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+
+                <Link className="serviceCardLink" href="/services">
+                  Learn more
+                  <span aria-hidden="true">→</span>
+                </Link>
+              </article>
+            ))}
           </div>
         </div>
+      </section>
 
-        <p style={{marginTop: "12px"}}>
-          <em>Additional client references and engagement details are available upon request.</em>
-        </p>
+      <section className="section homeOutcomeSection">
+        <div className="container homeOutcomeGrid">
+          <div>
+            <p className="eyebrow">Selected Engineering Outcome</p>
+
+            <h2>Reducing Environment Provisioning from Days to Hours</h2>
+
+            <p className="sectionLead">
+              Coastonia led the design and implementation of an automated
+              provisioning process for new enterprise customer environments.
+            </p>
+
+            <p>
+              The previous process required several days of coordinated manual
+              work. The redesigned workflow reduced provisioning time to hours
+              while improving consistency, reducing operational effort, and
+              creating a repeatable foundation for future growth.
+            </p>
+
+            <Link className="button secondaryButton" href="/current-engagement">
+              Read the Engagement Overview
+            </Link>
+          </div>
+
+          <div className="outcomePanel">
+            <div className="outcomeMetric">
+              <span>Before</span>
+              <strong>Several days</strong>
+            </div>
+
+            <div className="outcomeArrow" aria-hidden="true">
+              →
+            </div>
+
+            <div className="outcomeMetric">
+              <span>After</span>
+              <strong>Completed in hours</strong>
+            </div>
+
+            <div className="outcomeBenefits">
+              <span>Improved consistency</span>
+              <span>Reduced manual effort</span>
+              <span>Accelerated onboarding</span>
+              <span>Scalable process</span>
+            </div>
+          </div>
+        </div>
       </section>
-<div className="divider" />
-      <section className="section">
-        <h2>How Coastonia Engages</h2>
-        <ul className="list">
-          <li><strong>Principal ownership</strong> of architecture, delivery, and operational outcomes.</li>
-          <li><strong>Hands-on execution</strong> alongside engineering teams and stakeholders.</li>
-          <li><strong>Client-safe communication</strong> with optional deeper references available privately.</li>
-        </ul>
+
+      <section className="section homeExperienceSection">
+        <div className="container homeExperienceGrid">
+          <div className="homeExperienceVisual">
+            <Image
+              src="/images/billing-rev-man-transparent.png"
+              alt="Enterprise billing and revenue management platform"
+              width={700}
+              height={520}
+              className="homeExperienceImage"
+            />
+          </div>
+
+          <div>
+            <p className="eyebrow">Deep Enterprise Experience</p>
+
+            <h2>Enterprise Platforms, Billing, and Integration</h2>
+
+            <p className="sectionLead">
+              Coastonia combines modern platform engineering with decades of
+              enterprise software and billing experience.
+            </p>
+
+            <p>
+              This includes Oracle Billing and Revenue Management, enterprise
+              Java applications, application security, REST and SOAP
+              integrations, GraphQL, PostgreSQL, messaging platforms, and
+              production delivery.
+            </p>
+
+            <p>
+              Enterprise billing remains an important Coastonia capability, but
+              it now sits within a broader platform-engineering and technical-
+              leadership practice.
+            </p>
+
+            <Link className="textLink" href="/services">
+              Explore enterprise capabilities →
+            </Link>
+          </div>
+        </div>
       </section>
-    </>
+
+      <section className="homeCtaSection">
+        <div className="container homeCtaInner">
+          <div>
+            <p className="eyebrow lightEyebrow">Build with confidence</p>
+            <h2>Need help improving a complex software platform?</h2>
+            <p>
+              Let&apos;s discuss your architecture, delivery process, cloud
+              platform, or production challenge.
+            </p>
+          </div>
+
+          <Link className="button lightButton" href="/contact">
+            Start a Conversation
+          </Link>
+        </div>
+      </section>
+    </main>
   );
 }
