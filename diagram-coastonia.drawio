@@ -1,0 +1,136 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Page-1" id="D7YlbkYJwTdB0jsGUF2G">
+    <mxGraphModel dx="2276" dy="875" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nLHX15k34Fi7AICdOsoL-15" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="160" y="120" width="510" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="nLHX15k34Fi7AICdOsoL-1" value="COASTONIA" style="whiteSpace=wrap;html=1;aspect=fixed;" parent="1" vertex="1">
+          <mxGeometry x="291" y="450" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="nLHX15k34Fi7AICdOsoL-11" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;Udemy Subscription&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="500" y="330" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nLHX15k34Fi7AICdOsoL-12" value="Chatgpt Subscription" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="500" y="290" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nLHX15k34Fi7AICdOsoL-13" value="Technology" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="270" y="180" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nLHX15k34Fi7AICdOsoL-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.337;entryY=1.006;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="nLHX15k34Fi7AICdOsoL-1" target="nLHX15k34Fi7AICdOsoL-15" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nLHX15k34Fi7AICdOsoL-17" value="JarOfJewels" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="20" y="790" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nLHX15k34Fi7AICdOsoL-18" value="Sensorius.ca" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="490" y="625" width="80" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="nLHX15k34Fi7AICdOsoL-19" value="Artgianos" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="170" y="1000" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nLHX15k34Fi7AICdOsoL-20" value="Jeremyhynes" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="140" y="520" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nLHX15k34Fi7AICdOsoL-21" value="Budgitrax" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="170" y="755" width="80" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="nLHX15k34Fi7AICdOsoL-22" value="Mutual Funds" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="20" y="840" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-2" value="Books" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="410" y="160" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-3" value="Subscriptions" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="470" y="220" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-5" value="Memory" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="180" y="140" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-6" value="Printer" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="180" y="165" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-7" value="Laptop" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="180" y="190" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-8" value="EXPENSES&lt;div&gt;CLAIM TAXES&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-40" y="120" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-9" value="Clients" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-20" y="190" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-10" value="Meals&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start; text-wrap-mode: nowrap;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22Phone%22%20style%3D%22rounded%3D0%3BwhiteSpace%3Dwrap%3Bhtml%3D1%3B%22%20vertex%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%22-20%22%20y%3D%22190%22%20width%3D%2250%22%20height%3D%2230%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start; text-wrap-mode: nowrap;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22Phone%22%20style%3D%22rounded%3D0%3BwhiteSpace%3Dwrap%3Bhtml%3D1%3B%22%20vertex%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%22-20%22%20y%3D%22190%22%20width%3D%2250%22%20height%3D%2230%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="220" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-11" value="Hotel" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry y="250" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-12" value="Gas" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="270" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-13" value="% of utilites" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-230" y="190" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-14" value="% of mortgage" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-230" y="230" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-15" value="Hockey game" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="290" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-16" value="% of property tax" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-230" y="270" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-17" value="Domains" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="270" y="350" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-18" value="AWS" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="291" y="300" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-19" value="Chair" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="180" y="215" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-20" value="Monitors" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="180" y="240" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-21" value="Head phones" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="180" y="266" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-22" value="online store" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1000" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-23" value="Tech Business" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="950" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-24" value="Coastonia" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="570" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-25" value="Christinaity" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="130" y="795" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-26" value="Financial Website" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="755" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-27" value="StockTracker" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="130" y="845" width="80" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-28" value="Sensorius.ai" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="890" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-29" value="Tech Product" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="625" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-30" value="INCOME STREAMS" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-200" y="850" width="90" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-36" value="Local Wood working" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1050" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WLVMhvV7tKZv6uIURn3A-37" value="Coastonia" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="950" width="80" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

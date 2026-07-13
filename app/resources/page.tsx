@@ -1,55 +1,57 @@
 import Link from "next/link";
 
-type Post = {
-  title: string;
-  slug: string;
-  summary: string;
-  tags: string[];
-  date: string;
-};
-
-const posts: Post[] = [
-  {
-    title: "Release Management for Microservices: A Practical GitLab CI/CD Approach",
-    slug: "release-management-microservices-gitlab",
-    summary: "A practical approach to governing releases across microservices using GitLab pipelines, promotion stages, and rollback discipline.",
-    tags: ["GitLab CI/CD", "Microservices", "Release Management"],
-    date: "2025-12-18",
-  },
-  {
-    title: "AWS RDS PostgreSQL: Operational Ownership Checklist",
-    slug: "aws-rds-postgresql-ops-checklist",
-    summary: "A field-tested checklist for owning PostgreSQL on RDS in production: monitoring, schema support, maintenance patterns, and risk controls.",
-    tags: ["AWS", "RDS", "PostgreSQL"],
-    date: "2025-12-18",
-  },
-];
-
 export default function ResourcesPage() {
   return (
-    <section className="section">
-      <h1>Resources</h1>
-      <p>
-        Practical notes on enterprise billing platforms, AWS-hosted microservices, DevOps delivery, and secure operations.
-        Articles are written to be client-safe while remaining technically useful.
+    <main className="container section">
+      <p className="eyebrow">Resources & Insights</p>
+
+      <h1>Practical Engineering Knowledge</h1>
+
+      <p className="sectionLead">
+        Articles, guides, and hands-on engineering projects covering platform
+        engineering, cloud modernization, production reliability, technical
+        leadership, and AI-assisted software development.
       </p>
 
       <div className="grid cols-2">
-        {posts.map((p) => (
-          <div key={p.slug} className="card">
-            <h2 style={{marginBottom: 6}}>{p.title}</h2>
-            <small>{p.date} • {p.tags.join(" · ")}</small>
-            <p style={{marginTop: 10}}>{p.summary}</p>
-            <div className="ctaRow">
-              <Link className="button" href={`/resources/${p.slug}`}>Read</Link>
-            </div>
-          </div>
-        ))}
+        <article className="card">
+          <h2>Platform Engineering</h2>
+          <p>
+            Kubernetes, CI/CD, release engineering, environment automation,
+            cloud platforms, and developer enablement.
+          </p>
+        </article>
+
+        <article className="card">
+          <h2>Technical Leadership</h2>
+          <p>
+            Architecture reviews, code quality, mentoring, engineering
+            standards, and cross-functional delivery.
+          </p>
+        </article>
+
+        <article className="card">
+          <h2>Production Reliability</h2>
+          <p>
+            Incident response, root-cause analysis, observability, deployment
+            safety, and operational automation.
+          </p>
+        </article>
+
+        <article className="card">
+          <h2>Coastonia Labs</h2>
+          <p>
+            Hands-on projects exploring Kubernetes, Prometheus, Grafana,
+            automation, platform operations, and AI engineering.
+          </p>
+        </article>
       </div>
 
-      <p style={{marginTop: 16}}>
-        Looking for something specific? Email <a href="mailto:jhynes@coastonia.com">jhynes@coastonia.com</a>.
-      </p>
-    </section>
+      <div className="ctaRow">
+        <Link className="button" href="/contact">
+          Start a Conversation
+        </Link>
+      </div>
+    </main>
   );
 }
