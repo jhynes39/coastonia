@@ -14,10 +14,10 @@ const nunito = Nunito({
 /* import HeaderBand from "./components/HeaderBand";    */
 
 export const metadata = {
-  title: "Coastonia Technology Services",
-  description: "Enterprise Billing, Cloud Platform & DevOps Consulting",
+  title: "Coastonia Technology Services | Engineering Better Platforms",
+  description:
+    "Technical leadership, platform engineering, cloud modernization, automation, and enterprise integration services.",
 };
-
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

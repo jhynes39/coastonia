@@ -18,17 +18,19 @@ export default function HomePage() {
       <HeroBackdrop />
   <div style={{ position: "relative" }}>
     {/* existing hero content stays the same */}
-        <h1>Enterprise Billing & DevOps Consulting</h1>
+        <h1>Engineering Better Platforms</h1>
 	 <div className="introGrid">
     {/* Text */}
         <div className="introText">
 
 
 
-<h2>DevOps & Release Engineering Services</h2>
+<h2>Technical Leadership and Platform Engineering</h2>
 <p>
-Coastonia Technology Services provides secure, reliable, and repeatable DevOps solutions that enable organizations to deploy and operate cloud-based applications with confidence.</p>
-
+  Coastonia Technology Services helps engineering teams build, modernize,
+  and operate reliable software platforms through hands-on technical
+  leadership, cloud engineering, automation, and practical delivery.
+</p>
 
 
 	

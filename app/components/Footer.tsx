@@ -12,7 +12,7 @@ export default function Footer() {
           <div>
             <h2 className="ctsFooterCtaTitle">Ready to discuss a consulting engagement?</h2>
             <p className="ctsFooterCtaSub">
-              Cloud platforms, DevOps delivery, and enterprise billing expertise — delivered with principal ownership.
+	    Technical leadership, platform engineering, cloud modernization, and enterprise integration — delivered with hands-on ownership.
             </p>
           </div>
 
@@ -46,7 +46,9 @@ export default function Footer() {
 
 	    
             <div className="ctsFooterBrandName">Coastonia Technology Services</div>
-            <div className="ctsFooterBrandTag">Enterprise Billing • Cloud Platforms • DevOps</div>
+	    <div className="ctsFooterBrandTag">
+  Technical Leadership • Platform Engineering • Cloud Modernization
+</div>
 
           </div>
 

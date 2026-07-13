@@ -23,14 +23,15 @@ export default function Nav() {
         </Link>
 
         {/* Desktop nav */}
-        <nav className="navLinks">
-          <Link href="/">Home</Link>
-          <Link href="/services">Services</Link>
-          <Link href="/about">About</Link>
-          <Link href="/resources">Resources</Link>
-          <Link href="/contact">Contact</Link>
-          <Link href="/careers">Careers</Link>
-        </nav>
+<nav className="navLinks">
+  <Link href="/">Home</Link>
+  <Link href="/services">Services</Link>
+  <Link href="/current-engagement">Current Engagement</Link>
+  <Link href="/resources">Resources</Link>
+  <Link href="/about">About</Link>
+  <Link href="/contact">Contact</Link>
+</nav>
+
 
         {/* Mobile toggle */}
         <button
@@ -47,10 +48,10 @@ export default function Nav() {
         <nav className="mobileNav">
           <Link href="/" onClick={() => setOpen(false)}>Home</Link>
           <Link href="/services" onClick={() => setOpen(false)}>Services</Link>
-          <Link href="/about" onClick={() => setOpen(false)}>About</Link>
+          <Link href="/current-engagement" onClick={() => setOpen(false)}>Current Engagement</Link>
           <Link href="/resources" onClick={() => setOpen(false)}>Resources</Link>
+          <Link href="/about" onClick={() => setOpen(false)}>About</Link>
           <Link href="/contact" onClick={() => setOpen(false)}>Contact</Link>
-          <Link href="/careers" onClick={() => setOpen(false)}>Careers</Link>
         </nav>
       )}
     </header>
