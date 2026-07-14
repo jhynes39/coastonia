@@ -1,7 +1,14 @@
+import { Inter } from "next/font/google";
+
 import "./globals.css";
 import Nav from "./components/Nav";
 import Footer from "./components/Footer";
 import { Nunito } from "next/font/google";
+
+const inter = Inter({
+  subsets: ["latin"],
+  display: "swap",
+});
 
 const nunito = Nunito({
   subsets: ["latin"],
@@ -22,7 +29,7 @@ export const metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={nunito.variable}>
-      <body>
+      <body className={inter.className}>
         <Nav />
         <main className="container">{children}</main>
         <Footer />

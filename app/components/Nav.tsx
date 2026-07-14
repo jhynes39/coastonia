@@ -31,14 +31,16 @@ export default function Nav() {
           aria-label="Coastonia Technology Services home"
           onClick={() => setOpen(false)}
         >
+	 <div className="siteBrandLogoWrap">
           <Image
-            src="/images/coastonia-logo.png"
+            src="/images/Coastonia_Logo.png"
             alt="Coastonia Technology Services"
-            width={260}
-            height={84}
+            width={380}
+            height={120}
             className="siteBrandLogo"
             priority
           />
+	  </div>
         </Link>
 
         <nav className="desktopNavigation" aria-label="Primary navigation">

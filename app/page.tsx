@@ -52,28 +52,33 @@ const services = [
   },
 ];
 
+
+
+
 const stats = [
   {
-    value: "30",
-    suffix: " years",
-    label: "Enterprise engineering experience",
+    value: "30+",
+    suffix: "",
+    label: "Years Building Enterprise Software",
   },
   {
-    value: "12",
+    value: "12+",
     suffix: "",
-    label: "Microservices supported",
+    label: "Cloud Microservices Managed",
   },
   {
-    value: "4",
+    value: "Monthly",
     suffix: "",
-    label: "Developers coordinated",
+    label: "Production Releases Led",
   },
   {
     value: "Days → Hours",
     suffix: "",
-    label: "Environment provisioning improvement",
+    label: "Customer Environment Automation",
   },
 ];
+
+
 
 export default function HomePage() {
   return (
@@ -81,7 +86,7 @@ export default function HomePage() {
       <section className="homeHero">
         <div className="container homeHeroGrid">
           <div className="homeHeroContent">
-            <p className="eyebrow">Coastonia Technology Services</p>
+            <p className="eyebrow">Technical Leadership. Platform Engineering. Real Outcomes.</p>
 
             <h1>Engineering Better Platforms</h1>
 
@@ -93,7 +98,7 @@ export default function HomePage() {
 
             <div className="homeHeroActions">
               <Link className="button primaryButton" href="/contact">
-                Start a Conversation
+               Start a Conversation → 
               </Link>
 
               <Link
@@ -104,7 +109,7 @@ export default function HomePage() {
               </Link>
             </div>
 
-            <div className="homeHeroTrust">
+            <div className="heroCapabilityRow">
               <span>Technical Leadership</span>
               <span>Platform Engineering</span>
               <span>Cloud Modernization</span>
@@ -118,10 +123,10 @@ export default function HomePage() {
 
             <div className="heroImageFrame">
               <Image
-                src="/images/devops-cicd-transparent.png"
-                alt=""
-                width={720}
-                height={560}
+                src="/images/coastonia-platform-architecture.png"
+                alt="Coastonia cloud platform architecture showing applications, integrations, services, data stores, Kubernetes, CI/CD, observability, and AWS infrastructure"
+                width={900}
+                height={650}
                 className="heroPlatformImage"
                 priority
               />
@@ -143,8 +148,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="homeStatsSection">
-        <div className="container homeStatsGrid">
+	<section className="homeStatsSection">
+  	<div className="homeStatsGrid">
           {stats.map((stat) => (
             <div className="homeStat" key={stat.label}>
               <div className="homeStatValue">
