@@ -2166,11 +2166,6 @@ font-family: var(--font-nunito), ui-sans-serif, system-ui, -apple-system;
   padding-bottom: 0.65rem;
 }
 
-.siteBrandLogo {
-  width: 190px !important;
-  height: auto !important;
-  max-height: 62px;
-}
 
 .desktopNavigation {
   gap: 0.65rem;
@@ -2192,11 +2187,11 @@ font-family: var(--font-nunito), ui-sans-serif, system-ui, -apple-system;
 }
 
 .homeHeroContent h1 {
-  max-width: 650px;
+  max-width: 620px;
   margin-bottom: 1.4rem;
-  font-size: clamp(3.4rem, 5.2vw, 5.35rem);
-  line-height: 0.96;
-  letter-spacing: -0.055em;
+  font-size: clamp(4rem, 5vw, 5rem);
+  line-height: 0.95;
+  letter-spacing: -0.05em;
 }
 
 .homeHeroLead {
@@ -2445,10 +2440,6 @@ font-family: var(--font-nunito), ui-sans-serif, system-ui, -apple-system;
   width: min(calc(100% - 64px), 1480px);
 }
 
-.homeStat {
-  min-height: 150px;
-  padding: 2rem 2.4rem;
-}
 
 .homeStatValue {
   font-size: clamp(2rem, 3vw, 2.8rem);
@@ -2458,27 +2449,356 @@ font-family: var(--font-nunito), ui-sans-serif, system-ui, -apple-system;
 .siteBrand {
   display: flex;
   align-items: center;
-  flex-shrink: 0;
+  width: 320px;
+  flex: 0 0 320px;
 }
 
 
-.siteBrandLogoWrap {
-    width: 360px;
-    display: flex;
-    align-items: center;
-}
 
 
 .siteBrandLogo {
 	display: block;
     width: 100%;
     height: auto;
-    object-fit: contain;
 }
 
 
 .headerInner {
-  min-height: 100px;
+	display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 96px;
+  gap: 2rem;
 }
 
 
+.siteBrandLogo {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: contain;
+}
+
+
+@media (max-width: 900px) {
+  .siteBrand {
+    width: 240px;
+    flex-basis: 240px;
+  }
+}
+
+@media (max-width: 520px) {
+  .siteBrand {
+    width: 190px;
+    flex-basis: 190px;
+  }
+}
+
+.heroCapabilities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 26px;
+    margin-top: 38px;
+}
+
+.capability {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+
+    color: #103d9d;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.capability svg {
+    width: 28px;
+    height: 28px;
+}
+
+.capability:hover {
+    transform: translateY(-2px);
+    transition: .2s;
+}
+
+.capability span {
+  color: #163b76;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+/* Coastonia metrics bar */
+
+.homeStatsSection {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(
+    135deg,
+    #073f9f 0%,
+    #0759c9 52%,
+    #0645a5 100%
+  );
+}
+
+.homeStatsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  width: min(calc(100% - 64px), 1480px);
+  margin-inline: auto;
+}
+
+.statCard {
+  min-width: 0;
+  min-height: 126px;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.75rem 2rem;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.statCard:last-child {
+  border-right: 0;
+}
+
+.statIcon {
+  width: 58px;
+  height: 58px;
+  flex: 0 0 58px;
+  display: grid;
+  place-items: center;
+  border: 2px solid rgba(255, 255, 255, 0.28);
+  border-radius: 50%;
+  color: #ffffff;
+}
+
+.statIcon svg {
+  width: 27px;
+  height: 27px;
+  stroke-width: 1.8;
+}
+
+.statText {
+  min-width: 0;
+}
+
+.statText strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #ffffff;
+  font-size: clamp(1.75rem, 2.6vw, 2.55rem);
+  font-weight: 850;
+  line-height: 1;
+  letter-spacing: -0.035em;
+}
+
+.statText span {
+  display: block;
+  max-width: 190px;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+@media (max-width: 1050px) {
+  .homeStatsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .statCard:nth-child(2) {
+    border-right: 0;
+  }
+
+  .statCard:nth-child(-n + 2) {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+}
+
+@media (max-width: 650px) {
+  .homeStatsGrid {
+    width: 100%;
+    grid-template-columns: 1fr;
+  }
+
+  .statCard {
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .statCard:last-child {
+    border-bottom: 0;
+  }
+}
+
+
+/* Coastonia service cards */
+
+.homeServicesSection {
+  padding-top: 3.5rem;
+  padding-bottom: 5rem;
+  background: #ffffff;
+}
+
+.sectionHeaderRow {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.sectionHeaderRow h2 {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.homeServiceGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.homeServiceCard {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 410px;
+  padding: 1.55rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.055);
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    border-color 180ms ease;
+}
+
+.homeServiceCard::before {
+  display: none;
+}
+
+.homeServiceCard:hover {
+  transform: translateY(-4px);
+  border-color: #bfdbfe;
+  box-shadow: 0 16px 38px rgba(15, 23, 42, 0.1);
+}
+
+.serviceCardHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.serviceIcon {
+  width: 52px;
+  height: 52px;
+  flex: 0 0 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #eff6ff, #dbeafe);
+  color: #1765d8;
+}
+
+.serviceIcon svg {
+  width: 27px;
+  height: 27px;
+  stroke-width: 1.9;
+}
+
+.serviceEyebrow {
+  margin: 0 0 0.25rem;
+  color: #155eef;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.homeServiceCard h3 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 1.15rem;
+  line-height: 1.2;
+}
+
+.serviceDescription {
+  min-height: 74px;
+  margin: 0 0 1rem;
+  color: #64748b;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.homeServiceCard ul {
+  margin: 0 0 1.4rem;
+  padding: 0;
+  list-style: none;
+}
+
+.homeServiceCard li {
+  position: relative;
+  margin: 0.62rem 0;
+  padding-left: 1rem;
+  color: #334155;
+  font-size: 0.84rem;
+  line-height: 1.4;
+}
+
+.homeServiceCard li::before {
+  content: "";
+  position: absolute;
+  top: 0.55em;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #1765d8;
+}
+
+.serviceCardLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: auto;
+  color: #155eef;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+@media (max-width: 1150px) {
+  .homeServiceGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .sectionHeaderRow {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .homeServiceGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .homeServiceCard {
+    min-height: auto;
+  }
+
+  .serviceDescription {
+    min-height: 0;
+  }
+}

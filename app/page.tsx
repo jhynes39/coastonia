@@ -1,10 +1,28 @@
+import {
+  Cloud,
+  GitBranch,
+  ServerCog,
+  Clock3,
+  UploadCloud,
+  Puzzle,
+} from "lucide-react";
+
+import {
+  Calendar,
+  Code2,
+  Users,
+  Timer
+} from "lucide-react";
+
 import Image from "next/image";
 import Link from "next/link";
+
 
 const services = [
   {
     eyebrow: "Leadership",
     title: "Technical Leadership",
+    icon: Users,
     description:
       "Hands-on technical direction for teams responsible for complex, business-critical software.",
     items: [
@@ -17,6 +35,7 @@ const services = [
   {
     eyebrow: "Platforms",
     title: "Platform Engineering",
+    icon: Cloud,
     description:
       "Cloud platforms, workflows, and automation that help developers deliver reliable software efficiently.",
     items: [
@@ -29,6 +48,7 @@ const services = [
   {
     eyebrow: "Modernization",
     title: "Cloud Modernization",
+    icon: UploadCloud,
     description:
       "Practical modernization of enterprise software, infrastructure, and delivery processes.",
     items: [
@@ -41,6 +61,7 @@ const services = [
   {
     eyebrow: "Integration",
     title: "Enterprise Integration",
+    icon: Puzzle,
     description:
       "Reliable integration across applications, cloud services, billing systems, and external providers.",
     items: [
@@ -53,30 +74,29 @@ const services = [
 ];
 
 
-
-
 const stats = [
   {
     value: "30+",
-    suffix: "",
     label: "Years Building Enterprise Software",
+    icon: Calendar,
   },
   {
     value: "12+",
-    suffix: "",
     label: "Cloud Microservices Managed",
+    icon: ServerCog,
   },
   {
     value: "Monthly",
-    suffix: "",
     label: "Production Releases Led",
+    icon: GitBranch,
   },
   {
     value: "Days → Hours",
-    suffix: "",
     label: "Customer Environment Automation",
+    icon: Clock3,
   },
 ];
+
 
 
 
@@ -109,13 +129,28 @@ export default function HomePage() {
               </Link>
             </div>
 
-            <div className="heroCapabilityRow">
-              <span>Technical Leadership</span>
-              <span>Platform Engineering</span>
-              <span>Cloud Modernization</span>
-              <span>Enterprise Integration</span>
-            </div>
-          </div>
+<div className="heroCapabilities">
+  <div className="capability">
+     <Users aria-hidden="true" />
+    <span>Technical<br /> Leadership</span>
+  </div>
+
+  <div className="capability">
+  <Cloud aria-hidden="true" />
+    <span>Platform <br /> Engineering</span>
+  </div>
+
+  <div className="capability">
+    <UploadCloud aria-hidden="true" />
+    <span>Cloud <br />Modernization</span>
+  </div>
+
+  <div className="capability">
+  <Puzzle aria-hidden="true" />
+    <span>Enterprise <br />Integration</span>
+  </div>
+</div>
+</div>
 
           <div className="homeHeroVisual" aria-hidden="true">
             <div className="heroGlow heroGlowOne" />
@@ -148,40 +183,27 @@ export default function HomePage() {
         </div>
       </section>
 
-	<section className="homeStatsSection">
-  	<div className="homeStatsGrid">
-          {stats.map((stat) => (
-            <div className="homeStat" key={stat.label}>
-              <div className="homeStatValue">
-                {stat.value}
-                {stat.suffix && <span>{stat.suffix}</span>}
-              </div>
-              <p>{stat.label}</p>
-            </div>
-          ))}
+<section className="homeStatsSection">
+  <div className="homeStatsGrid">
+    {stats.map((stat) => {
+      const Icon = stat.icon;
+
+      return (
+        <div className="statCard" key={stat.label}>
+          <div className="statIcon">
+            <Icon aria-hidden="true" />
+          </div>
+
+          <div className="statText">
+            <strong>{stat.value}</strong>
+            <span>{stat.label}</span>
+          </div>
         </div>
-      </section>
+      );
+    })}
+  </div>
+</section>
 
-      <section className="section homeIntroSection">
-        <div className="container narrowContent">
-          <p className="eyebrow">Practical Engineering Leadership</p>
-
-          <h2>Helping Engineering Teams Deliver Better Software</h2>
-
-          <p className="sectionLead">
-            Modern software delivery requires more than new tools. It requires
-            clear technical direction, reliable engineering practices,
-            production ownership, and platforms that help developers succeed.
-          </p>
-
-          <p>
-            Coastonia works alongside engineering, product, quality assurance,
-            and operations teams to improve software delivery, modernize
-            platforms, automate repetitive work, strengthen production
-            reliability, and raise engineering standards.
-          </p>
-        </div>
-      </section>
 
       <section className="section homeServicesSection">
         <div className="container">
@@ -196,28 +218,68 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div className="homeServiceGrid">
-            {services.map((service) => (
-              <article className="homeServiceCard" key={service.title}>
-                <p className="serviceEyebrow">{service.eyebrow}</p>
-                <h3>{service.title}</h3>
-                <p>{service.description}</p>
 
-                <ul>
-                  {service.items.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
+<div className="homeServiceGrid">
+  {services.map((service) => {
+    const Icon = service.icon;
 
-                <Link className="serviceCardLink" href="/services">
-                  Learn more
-                  <span aria-hidden="true">→</span>
-                </Link>
-              </article>
-            ))}
+    return (
+      <article className="homeServiceCard" key={service.title}>
+        <div className="serviceCardHeader">
+          <div className="serviceIcon">
+            <Icon aria-hidden="true" />
+          </div>
+
+          <div>
+            <p className="serviceEyebrow">{service.eyebrow}</p>
+            <h3>{service.title}</h3>
           </div>
         </div>
+
+        <p className="serviceDescription">{service.description}</p>
+
+        <ul>
+          {service.items.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+
+        <Link className="serviceCardLink" href="/services">
+          Learn more <span aria-hidden="true">→</span>
+        </Link>
+      </article>
+    );
+  })}
+</div>
+
+
+
+	  
+        </div>
       </section>
+
+
+<section className="section homeIntroSection">
+  <div className="container narrowContent">
+    <p className="eyebrow">Practical Engineering Leadership</p>
+
+    <h2>Helping Engineering Teams Deliver Better Software</h2>
+
+    <p className="sectionLead">
+      Modern software delivery requires more than new tools. It requires
+      clear technical direction, reliable engineering practices,
+      production ownership, and platforms that help developers succeed.
+    </p>
+
+    <p>
+      Coastonia works alongside engineering, product, quality assurance,
+      and operations teams to improve software delivery, modernize
+      platforms, automate repetitive work, strengthen production
+      reliability, and raise engineering standards.
+    </p>
+  </div>
+</section>
+
 
       <section className="section homeOutcomeSection">
         <div className="container homeOutcomeGrid">
