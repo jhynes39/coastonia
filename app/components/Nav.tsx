@@ -1,10 +1,11 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 const links = [
+	{ href: "/", label: "Home" },
   { href: "/services", label: "Services" },
   { href: "/current-engagement", label: "Experience" },
   { href: "/resources", label: "Resources" },
@@ -12,7 +13,16 @@ const links = [
 ];
 
 export default function Nav() {
+  const pathname = usePathname();
   const [open, setOpen] = useState(false);
+
+  const isActive = (href: string) => {
+    if (href === "/") {
+      return pathname === "/";
+    }
+
+    return pathname === href || pathname.startsWith(`${href}/`);
+  };
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -21,6 +31,10 @@ export default function Nav() {
       document.body.style.overflow = "";
     };
   }, [open]);
+
+  useEffect(() => {
+    setOpen(false);
+  }, [pathname]);
 
   return (
     <header className="siteHeader">
@@ -31,29 +45,43 @@ export default function Nav() {
           aria-label="Coastonia Technology Services home"
           onClick={() => setOpen(false)}
         >
-	<img
-    src="/images/Coastonia_Logo_Header_Fixed.png"
-    alt="Coastonia Technology Services"
-    className="siteBrandLogo"
-    priority
-  />
+          <img
+            src="/images/Coastonia_Logo_Header_Fixed.png"
+            alt="Coastonia Technology Services"
+            className="siteBrandLogo"
+          />
         </Link>
 
         <nav className="desktopNavigation" aria-label="Primary navigation">
-          {links.map((link) => (
-            <Link key={link.href} href={link.href}>
-              {link.label}
-            </Link>
-          ))}
+          {links.map((link) => {
+            const active = isActive(link.href);
 
-          <Link href="/contact" className="navContactButton">
+            return (
+              <Link
+                key={link.href}
+                href={link.href}
+                className={`navLink${active ? " active" : ""}`}
+                aria-current={active ? "page" : undefined}
+              >
+                {link.label}
+              </Link>
+            );
+          })}
+
+          <Link
+            href="/contact"
+            className={`navContactButton${
+              isActive("/contact") ? " active" : ""
+            }`}
+            aria-current={isActive("/contact") ? "page" : undefined}
+          >
             Start a Conversation
           </Link>
         </nav>
 
         <button
           type="button"
-          className="mobileMenuButton"
+          className={`mobileMenuButton${open ? " open" : ""}`}
           aria-expanded={open}
           aria-controls="mobile-navigation"
           aria-label={open ? "Close navigation" : "Open navigation"}
@@ -72,19 +100,28 @@ export default function Nav() {
           aria-label="Mobile navigation"
         >
           <div className="container mobileNavigationInner">
-            {links.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                onClick={() => setOpen(false)}
-              >
-                {link.label}
-              </Link>
-            ))}
+            {links.map((link) => {
+              const active = isActive(link.href);
+
+              return (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className={`mobileNavLink${active ? " active" : ""}`}
+                  aria-current={active ? "page" : undefined}
+                  onClick={() => setOpen(false)}
+                >
+                  {link.label}
+                </Link>
+              );
+            })}
 
             <Link
               href="/contact"
-              className="navContactButton"
+              className={`navContactButton${
+                isActive("/contact") ? " active" : ""
+              }`}
+              aria-current={isActive("/contact") ? "page" : undefined}
               onClick={() => setOpen(false)}
             >
               Start a Conversation
